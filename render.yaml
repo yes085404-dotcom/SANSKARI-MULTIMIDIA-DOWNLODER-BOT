@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: sanskari-multimedia-downloader-bot
+    runtime: docker
+    plan: free
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: OWNER_ID
+        value: "8283878643"
+      - key: STORAGE_CHANNEL_ID
+        sync: false
+      - key: BOT_USERNAME
+        sync: false
+      - key: YT_COOKIES_B64
+        sync: false
